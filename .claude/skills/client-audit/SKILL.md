@@ -49,6 +49,8 @@ WebSearch "[business name] [city]" — look at Knowledge Panel:
 - Service areas listed (which cities)
 - Business hours present? Correct?
 - Website link correct?
+- Primary GBP category shown (e.g., "Locksmith" vs. "Security System Supplier") — note exactly what appears
+- Duplicate listing check: do multiple Knowledge Panels appear for this business? (flag immediately if yes — duplicate listings suppress rankings)
 
 ### 4. Citations — Check Each Platform
 WebSearch "[business name] [city] [platform]" for each:
@@ -158,12 +160,21 @@ Top search queries: [list]
 | [name] | | | | ✅/❌ | ✅/❌ |
 
 ### Top 5 Priorities
-Numbered list — specific, actionable, ordered by impact:
+Numbered list — specific, actionable, ordered by impact. Each priority must reference its category score (e.g., "Citations scored 4/10 — fix Bing Places and Apple Maps listings first"):
 1.
 2.
 3.
 4.
 5.
+
+### Month 1 Targets
+What realistic improvement looks like in the first 30–60–90 days, by lowest-scored category:
+
+| Category | Current Score | Realistic 30-Day | Realistic 90-Day |
+|---|---|---|---|
+| [lowest-scored categories first] | X/10 | X/10 | X/10 |
+
+Note: GBP Insights scores typically lag 60–90 days behind profile and content improvements. Set the expectation that visibility improves in Month 1–2 and calls follow in Month 2–3.
 
 ---
 

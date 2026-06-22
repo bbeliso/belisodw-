@@ -51,9 +51,16 @@ From Step 1 data:
 - Are they responding to reviews? (check if replies visible)
 
 ### Step 5 — Competitor Comparison
-For the #1 map pack competitor from Step 2:
-- Their review count vs. prospect's review count
+For each of the top 3 map pack competitors from Step 2:
+- Their review count and star rating vs. prospect's
 - Their last GBP post visible? vs. prospect's post recency
+
+### Step 6 — Citation Spot-Check
+Two quick searches:
+- WebSearch "[business name] [city] yelp" — listed? What's their Yelp rating and review count?
+- WebSearch "[business name] [city] facebook" — business page exists? Website link correct?
+
+Note any gap (unlisted, wrong website, no reviews on Yelp) — this becomes a potential gap in the report.
 
 ---
 
@@ -66,6 +73,14 @@ Produce exactly this structure — clean, no bullet-point walls, printable:
 *Prepared by Beliso Digital Works*
 
 **Summary:** [1 honest sentence — e.g. "You're showing up on Google, but three fixable gaps are likely sending calls to your competitors."]
+
+**Quick Stats**
+| | [Business Name] | [Top Competitor] |
+|---|---|---|
+| Google Reviews | X (⭐ X.X) | X (⭐ X.X) |
+| Map Pack Position | #X or Not in pack | #1 |
+| Last GBP Post | [date or "none visible"] | [date or "none visible"] |
+| On Yelp | ✅ / ❌ | — |
 
 ---
 
@@ -85,6 +100,8 @@ What it's costing you: [Frame as lost customers or calls — no jargon]
 
 **The Biggest Fix:** [1 sentence — the single highest-impact thing to do first]
 
+**Next Step:** Want to see what closing these gaps looks like in 90 days? I can walk you through exactly what we'd do — and what it's realistically worth.
+
 *Beliso Digital Works | bronson.beliso06@gmail.com*
 
 ---
@@ -99,3 +116,4 @@ What it's costing you: [Frame as lost customers or calls — no jargon]
 6. If reviews are more than 8 weeks old: that is always one of the gaps
 7. If not in the map pack top 3 for their primary keyword: that is always one of the gaps
 8. The output should fit on one printed page or one screen share
+9. Order gaps by impact — map pack absence → stale/no reviews → no website → no GBP posts → missing citations. The highest-impact gap is always Gap 1.

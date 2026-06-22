@@ -40,6 +40,8 @@ If Bronson hasn't provided numbers, ask for them in this exact format:
 - Any technical fixes: [list]
 ---
 
+> **Month 1 Note:** If this is the client's first month with no "before" numbers, use the baseline audit numbers as the "Last Month" column and label it "Baseline." Do NOT leave the table empty or skip the comparison.
+
 ---
 
 ## Output Format
@@ -62,9 +64,15 @@ Produce exactly this structure:
 | Google profile views | X | X | +X% or -X% |
 | Calls from Google | X | X | +X% or -X% |
 | Website clicks | X | X | +X% or -X% |
+| Direction requests | X | X | +X% or -X% |
 | Google reviews | X | X | +X new |
+| Star rating | X.X★ | X.X★ | +X.X or — |
 | "[primary keyword]" rank | #X | #X | ↑X or ↓X or — |
 | "[keyword 2]" rank | #X | #X | ↑X or ↓X or — |
+| *(GSC) Impressions* | *X* | *X* | *+X%* |
+| *(GSC) Clicks* | *X* | *X* | *+X%* |
+
+*(Omit the GSC rows if Search Console data is not available this month)*
 
 **What We Did This Month**
 [Bullet list — translate every item into plain language. No jargon.]
